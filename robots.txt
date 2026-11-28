@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infantejoia.vercel.app/sitemap.xml
