@@ -299,6 +299,15 @@
     .hero-text { position: relative; top: 1.75rem; }
     .quadro { align-self: start; }
   }
+
+  /* Botões do hero em telemóvel: uma só linha */
+  .btn .curto { display: none; }
+  @media (max-width: 600px) {
+    .btn .longo { display: none; }
+    .btn .curto { display: inline; }
+    .botoes { flex-wrap: nowrap; gap: .5rem; }
+    .botoes .btn { flex: 1 1 0; text-align: center; white-space: nowrap; padding: .55rem .5rem; font-size: .95rem; }
+  }
 </style>
 </head>
 <body>
@@ -322,9 +331,9 @@
           <p class="sub">Avaliado ao melhor preço</p>
         </div>
         <div class="botoes">
-          <a class="btn btn-verde" data-tel href="tel:+351934623948">Ligar para a loja</a>
+          <a class="btn btn-verde" data-tel href="tel:+351934623948">Ligar<span class="longo"> para a loja</span></a>
           <a class="btn btn-ouro" data-wa target="_blank" rel="noopener" href="https://wa.me/351964795819">WhatsApp</a>
-          <a class="btn btn-vazio" href="#contactos">Ver como chegar</a>
+          <a class="btn btn-vazio" href="#contactos"><span class="longo">Ver como chegar</span><span class="curto">Rota</span></a>
         </div>
       </div>
 

@@ -299,6 +299,15 @@
     .hero-text { position: relative; top: 1.75rem; }
     .quadro { align-self: start; }
   }
+
+  /* Botões do hero em telemóvel: uma só linha */
+  .btn .curto { display: none; }
+  @media (max-width: 600px) {
+    .btn .longo { display: none; }
+    .btn .curto { display: inline; }
+    .botoes { flex-wrap: nowrap; gap: .5rem; }
+    .botoes .btn { flex: 1 1 0; text-align: center; white-space: nowrap; padding: .55rem .5rem; font-size: .95rem; }
+  }
 </style>
 </head>
 <body>
@@ -322,9 +331,9 @@
           <p class="sub">Avaliado ao melhor preço</p>
         </div>
         <div class="botoes">
-          <a class="btn btn-verde" data-tel href="tel:+351934623948">Ligar para a loja</a>
+          <a class="btn btn-verde" data-tel href="tel:+351934623948">Ligar<span class="longo"> para a loja</span></a>
           <a class="btn btn-ouro" data-wa target="_blank" rel="noopener" href="https://wa.me/351964795819">WhatsApp</a>
-          <a class="btn btn-vazio" href="#contactos">Ver como chegar</a>
+          <a class="btn btn-vazio" href="#contactos"><span class="longo">Ver como chegar</span><span class="curto">Rota</span></a>
         </div>
       </div>
 
@@ -397,7 +406,7 @@ Sábado: 09:30 às 13:00</dd>
           <dd data-email-row><a data-email href="mailto:infantejoia.evora@gmail.com" data-fill="email">infantejoia.evora@gmail.com</a></dd>
         </dl>
         <div>
-          <p>Estamos em Vila Viçosa.</p>
+          <p>Estamos na Rua Dr. António José de Almeida, em Vila Viçosa.</p>
           <iframe class="mapa" id="mapa" title="Mapa com a localização da loja em Vila Viçosa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Dr.%20Ant%C3%B3nio%20Jos%C3%A9%20de%20Almeida%2C%2020%2C%207160-275%20Vila%20Vi%C3%A7osa&amp;z=17&amp;output=embed"></iframe>
           <a class="btn btn-verde" data-mapa target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Ant%C3%B3nio+Jos%C3%A9+de+Almeida%2C+20%2C+7160-275+Vila+Vi%C3%A7osa">Abrir no Google Maps</a>
         </div>
