@@ -384,8 +384,9 @@
   .loja h3 { font-family: var(--serif); font-weight: 400; font-synthesis: none; font-size: 1.5rem; margin: 0 0 .2rem; color: var(--verde); }
   .loja p { margin: 0; }
   @media (min-width: 820px) {
-    .info { grid-template-columns: repeat(auto-fit, minmax(13rem, auto)); justify-content: start; gap: 1.1rem 4rem; }
+    .info { display: flex; flex-wrap: wrap; gap: 1.1rem 2.5rem; }
     .lojas { grid-template-columns: 1fr 1fr; }
+    .info .horario { white-space: pre; }
   }
 </style>
 </head>
